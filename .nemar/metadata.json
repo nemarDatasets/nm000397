@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Executed and imagined grasp forces recorded with stereo-EEG (Murphy et al., 2016): 4 participants, power and pinch force-matching",
-  "description": "Stereo-EEG recordings from four adults with drug-resistant epilepsy performing force-matching tasks with a power grasp and a lateral pinch. Two participants also completed blocks in which they only imagined producing the force. Each block contained trials at three force targets (20, 30 and 40% of maximum voluntary contraction). The data are intended for studying how subsurface cortical modulations, including those in motor and insular cortex, discriminate executed and imagined grasp forces.",
-  "methods_description": "Stereo-EEG was recorded at 2000 Hz with a Neuroport amplifier from depth electrodes, alongside an analog dynamometer force signal. Participants matched force targets shown for 5 s, followed by 5 s of rest. Original Blackrock NSx files were converted losslessly to BrainVision format, and target periods from the Simulink log were written to events.tsv.",
+  "description": "Stereo-electroencephalography (SEEG) recorded from four adults with drug-resistant epilepsy during force-matching tasks using a power grasp and a lateral pinch. Two participants also performed blocks in which they only imagined producing the force. Each block contained trials at three force targets (20, 30 and 40% of maximum voluntary contraction). The dataset includes 46 blocks sampled at 2000 Hz with an analog force channel, and supports study of cortical and insular contributions to executed and imagined grasp force.",
+  "methods_description": "SEEG was recorded with a Blackrock Neuroport amplifier at 2000 Hz from depth electrodes, together with an analog dynamometer force signal. Participants matched force targets of 20, 30 and 40% of maximum voluntary contraction, with 5 s target presentation and 5 s rest. Both executed and imagined blocks were collected. Data were converted from Blackrock NSx files to BrainVision format with the samples unchanged.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,9 +32,9 @@
       "term": "insular cortex"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Epilepsy",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -89,8 +89,7 @@
     ".tsv",
     ".txt",
     ".vhdr",
-    ".vmrk",
-    ".yml"
+    ".vmrk"
   ],
-  "source_hash": "7d07a8ba8ec1505743839edfd7ee5d1517b4629d94f2459a9995983a3294fbc4"
+  "source_hash": "f730d501bf50ecb148de9b232959ab8c7fe72196aeaf8ddeaba0c082f8f0c260"
 }
